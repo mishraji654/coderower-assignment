@@ -4,7 +4,7 @@ const configurationSchema = new mongoose.Schema(
   {
     configId: { type: String, required: true, unique: true },
     matrix: {
-      type: [[String]], // 2D array of strings
+      type: [[String]],
       required: true,
       validate: {
         validator: (v) => Array.isArray(v) && v.every(row => Array.isArray(row)),
